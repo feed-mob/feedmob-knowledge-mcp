@@ -1,0 +1,24 @@
+{
+  "name": "feedmob-knowledge-mcp",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Streamable HTTP MCP server for FeedMob knowledge docs backed by SQLite FTS5.",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node --experimental-sqlite dist/http.js",
+    "test": "npm run build && node --experimental-sqlite --test dist/*.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
