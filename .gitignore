@@ -7,3 +7,5 @@ scraped/
 __MACOSX/
 .DS_Store
 *.log
+*.sqlite-shm
+*.sqlite-wal
