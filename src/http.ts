@@ -6,7 +6,7 @@ import { createServer } from './mcp.js';
 const host = process.env.HOST ?? '0.0.0.0';
 const port = Number.parseInt(process.env.PORT ?? '3000', 10);
 
-const app = createMcpExpressApp();
+const app = createMcpExpressApp({ host });
 
 app.get('/health', (_req: Request, res: Response) => {
   // Deliberately do not touch SQLite here; Coolify health checks only need process liveness.
